@@ -247,6 +247,7 @@ class AgentHarness:
             agent_instructions=agent_instructions,
             disable_file_access=False,
             disable_tool_auto_approval=False,
+            loop_max_iterations=5,
         )
         self.session = self.agent.create_session()
 
