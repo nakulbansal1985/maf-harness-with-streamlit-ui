@@ -1,0 +1,2 @@
+agent-framework-foundry==1.10.1
+streamlit==1.59.0

@@ -1,3 +1,7 @@
+# App related folders 
+.agents/*
+agent-file-memory/*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
